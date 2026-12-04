@@ -62,7 +62,8 @@ Accessible city guide for Padua, built to Android's inclusive-design guidelines.
 
 ## 🌱 Currently Working On
 - **Active view selection for articulated objects** (thesis)
-- **Explainable AI**
+- **snake-rl**: reinforcement learning agents for a batched Snake environment, in both fully and partially observable settings, benchmarked against a BFS heuristic baseline (Reinforcement Learning course, TensorFlow)
+- **Explainable AI**: our CNN / ViT / Mamba attention paper is under journal review (see [Publications](#-publications))
 
 ---
 
